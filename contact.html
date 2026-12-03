@@ -1,0 +1,77 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BrightHome Cleaning Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>BrightHome Cleaning Services</h1>
+        <p>A Cleaner Home, A Better Life</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact Us</h2>
+
+        <p>We would love to hear from you.</p>
+
+        <p><strong>Email:</strong> contact@brighthome.com</p>
+
+        <p><strong>Phone:</strong> +1 (612) 555-0147</p>
+
+        <p><strong>Location:</strong> Minneapolis, Minnesota, USA</p>
+
+        <h2>Send Us a Message</h2>
+
+        <form id="contactForm">
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required>
+
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" required>
+
+            <br><br>
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" required></textarea>
+
+            <br><br>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="response"></p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BrightHome Cleaning Services. All rights reserved.</p>
+    </footer>
+
+    <script>
+                document.getElementById("contactForm").addEventListener("submit", function(event) {
+                    event.preventDefault();
+
+                    document.getElementById("response").textContent =
+                        "Thank you! Your message has been received.";
+
+                    this.reset();
+                });
+    </script>
+
+</body>
+</html>
